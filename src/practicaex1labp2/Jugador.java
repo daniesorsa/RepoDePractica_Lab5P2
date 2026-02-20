@@ -9,7 +9,7 @@ public class Jugador {
     protected int rating;
     protected String equipo;
 
-    public Jugador(String nombre, int edad, String nacionalidad,int rating, char pieHabil, String equipo) {
+    public Jugador(String nombre, int edad, String nacionalidad, char pieHabil, String equipo) {
         this.nombre = nombre;
         this.edad = edad;
         this.nacionalidad = nacionalidad;

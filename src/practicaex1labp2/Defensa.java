@@ -6,8 +6,8 @@ public class Defensa extends Jugador {
     private int ritmo;
     private int entrada;
 
-    public Defensa(String nombre, int edad, String nacionalidad, int rating, char pieHabil, String equipo) {
-        super(nombre, edad, nacionalidad, rating, pieHabil, equipo);
+    public Defensa(String nombre, int edad, String nacionalidad, char pieHabil, String equipo) {
+        super(nombre, edad, nacionalidad, pieHabil, equipo);
         this.fisico = rating();
         this.ritmo = rating();
         this.entrada = rating();
@@ -23,7 +23,7 @@ public class Defensa extends Jugador {
     
     //@Override
     public int rating() {
-        return rnd.nextInt(1,6) * 13;
+        return rnd.nextInt(1,6) * 12;
     }
     
 }

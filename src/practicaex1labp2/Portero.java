@@ -6,8 +6,8 @@ public class Portero extends Jugador{
     private int lanzamiento;
     private int pase;
 
-    public Portero(String nombre, int edad, String nacionalidad, int rating, char pieHabil, String equipo) {
-        super(nombre, edad, nacionalidad, rating, pieHabil, equipo);
+    public Portero(String nombre, int edad, String nacionalidad, char pieHabil, String equipo) {
+        super(nombre, edad, nacionalidad, pieHabil, equipo);
         this.agarre = rating();
         this.lanzamiento = rating();
         this.pase = rating();

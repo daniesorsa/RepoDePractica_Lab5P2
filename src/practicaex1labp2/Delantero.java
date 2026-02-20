@@ -6,8 +6,8 @@ public class Delantero extends Jugador {
     private int disparo;
     private int regate;
 
-    public Delantero(String nombre, int edad, String nacionalidad, int rating, char pieHabil, String equipo) {
-        super(nombre, edad, nacionalidad, rating, pieHabil, equipo);
+    public Delantero(String nombre, int edad, String nacionalidad, char pieHabil, String equipo) {
+        super(nombre, edad, nacionalidad, pieHabil, equipo);
         this.ritmo = rating();
         this.disparo = rating();
         this.regate = rating();
@@ -23,6 +23,6 @@ public class Delantero extends Jugador {
     
     //@Override
     public int rating() {
-        return rnd.nextInt(1,6) * 13;
+        return rnd.nextInt(1,6) * 12;
     }
 }

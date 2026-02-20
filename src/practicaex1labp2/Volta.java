@@ -1,6 +1,12 @@
 package practicaex1labp2;
+
+import java.util.ArrayList;
+import javax.swing.JOptionPane;
+
 public class Volta extends javax.swing.JFrame {
-    
+    ArrayList<Jugador> jugadores = new ArrayList<>();
+    ArrayList<Equipo> equipos = new ArrayList<>();
+    ArrayList<Estadio> estadios = new ArrayList<>();
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Volta.class.getName());
 
     /**
@@ -19,21 +25,182 @@ public class Volta extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        btn_CrearEquipo = new javax.swing.JButton();
+        btn_CrearEstadio = new javax.swing.JButton();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        jTextArea1 = new javax.swing.JTextArea();
+        btn_CrearJugador = new javax.swing.JButton();
+        btn_VerListados = new javax.swing.JButton();
+        btn_Simulacion = new javax.swing.JButton();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        btn_CrearEquipo.setText("Crear Equipo");
+        btn_CrearEquipo.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btn_CrearEquipoMouseClicked(evt);
+            }
+        });
+        btn_CrearEquipo.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_CrearEquipoActionPerformed(evt);
+            }
+        });
+
+        btn_CrearEstadio.setText("Crear Estadio");
+        btn_CrearEstadio.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btn_CrearEstadioMouseClicked(evt);
+            }
+        });
+        btn_CrearEstadio.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_CrearEstadioActionPerformed(evt);
+            }
+        });
+
+        jScrollPane1.setHorizontalScrollBarPolicy(javax.swing.ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
+        jScrollPane1.setVerticalScrollBarPolicy(javax.swing.ScrollPaneConstants.VERTICAL_SCROLLBAR_NEVER);
+
+        jTextArea1.setColumns(20);
+        jTextArea1.setFont(new java.awt.Font("Arial", 1, 14)); // NOI18N
+        jTextArea1.setRows(5);
+        jTextArea1.setText("Liga Nacional");
+        jScrollPane1.setViewportView(jTextArea1);
+
+        btn_CrearJugador.setText("Crear Jugador");
+        btn_CrearJugador.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btn_CrearJugadorMouseClicked(evt);
+            }
+        });
+        btn_CrearJugador.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_CrearJugadorActionPerformed(evt);
+            }
+        });
+
+        btn_VerListados.setText("Ver Listados");
+
+        btn_Simulacion.setText("Simulacion");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGroup(layout.createSequentialGroup()
+                            .addGap(140, 140, 140)
+                            .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGroup(layout.createSequentialGroup()
+                            .addGap(153, 153, 153)
+                            .addComponent(btn_CrearEstadio)))
+                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, layout.createSequentialGroup()
+                        .addGap(25, 25, 25)
+                        .addComponent(btn_CrearJugador)
+                        .addGap(18, 18, 18)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(btn_CrearEquipo)
+                            .addComponent(btn_Simulacion, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
+                .addGap(18, 18, 18)
+                .addComponent(btn_VerListados)
+                .addContainerGap(30, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(25, 25, 25)
+                .addComponent(btn_CrearEstadio)
+                .addGap(39, 39, 39)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btn_Simulacion)
+                    .addComponent(btn_CrearJugador)
+                    .addComponent(btn_VerListados))
+                .addGap(42, 42, 42)
+                .addComponent(btn_CrearEquipo, javax.swing.GroupLayout.PREFERRED_SIZE, 27, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(73, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btn_CrearEstadioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_CrearEstadioActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btn_CrearEstadioActionPerformed
+
+    private void btn_CrearEquipoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_CrearEquipoActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btn_CrearEquipoActionPerformed
+
+    private void btn_CrearJugadorActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_CrearJugadorActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btn_CrearJugadorActionPerformed
+
+    private void btn_CrearJugadorMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btn_CrearJugadorMouseClicked
+
+        String nombre = validacionStr("Ingrese el nombre:");
+        String edadStr = JOptionPane.showInputDialog(null, "Ingrese la edad: ");
+        int edad = validacionInt(edadStr);
+        String nacionalidad = validacionStr("Ingrese la nacionalidad:");
+        String pieHabilStr = JOptionPane.showInputDialog(null, "Ingrese el pie habil\n1. L\n2. R");
+        int pieHabilInt = validacionInt(pieHabilStr);
+        char pieHabil = ' ';
+        if(pieHabilInt == 1) pieHabil = 'L';
+        else pieHabil = 'R';
+        String equipo = validacionStr("Ingrese la equipo:");
+        
+        String[] tiposDeJugador = {"Portero", "Defensa", "Mediocampista", "Delantero"};
+        String seleccion = (String) JOptionPane.showInputDialog(
+                null,
+                "Seleccione el tipo de jugador que desea crear:", // Mensaje
+                "Tipo de Jugador", // Título de la ventana
+                JOptionPane.QUESTION_MESSAGE, // Tipo de ícono
+                null, // Ícono personalizado (null usa el por defecto)
+                tiposDeJugador, // El arreglo de opciones
+                tiposDeJugador[0] // La opción que aparecerá seleccionada por defecto ("Portero")
+        );
+        if (seleccion != null) {
+            switch (seleccion) {
+                case "Portero":
+                    //String nombre, int edad, String nacionalidad, int rating, char pieHabil, String equipo
+                    jugadores.add(new Portero(nombre, edad, nacionalidad, pieHabil, equipo));
+                    break;
+                case "Defensa":
+                    jugadores.add(new Defensa(nombre, edad, nacionalidad, pieHabil, equipo));
+                    break;
+                case "Mediocampista":
+                    jugadores.add(new Mediocampista(nombre, edad, nacionalidad, pieHabil, equipo));
+                    break;
+                case "Delantero":
+                    jugadores.add(new Delantero(nombre, edad, nacionalidad, pieHabil, equipo));
+                    break;
+            }
+        } else {
+            JOptionPane.showMessageDialog(null, "Operación cancelada.");
+        }        
+        
+    }//GEN-LAST:event_btn_CrearJugadorMouseClicked
+
+    private void btn_CrearEquipoMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btn_CrearEquipoMouseClicked
+        // TODO add your handling code here:
+        String nombre = validacionStr("Ingrese el nombre:");
+        String pais = JOptionPane.showInputDialog(null, "Ingrese el pais: ");
+        equipos.add(new Equipo(nombre,pais));
+    }//GEN-LAST:event_btn_CrearEquipoMouseClicked
+
+    private void btn_CrearEstadioMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btn_CrearEstadioMouseClicked
+        // TODO add your handling code here:
+        String nombre = validacionStr("Ingrese el nombre:");
+        String capacidadStr = JOptionPane.showInputDialog(null, "Ingrese la edad: ");
+        int capacidad = validacionInt(capacidadStr);
+        String equipo = JOptionPane.showInputDialog(null, "Ingrese a que equipo pertenece: ");
+        estadios.add(new Estadio(nombre,capacidad,equipo));
+        
+    }//GEN-LAST:event_btn_CrearEstadioMouseClicked
 
     /**
      * @param args the command line arguments
@@ -60,6 +227,50 @@ public class Volta extends javax.swing.JFrame {
         java.awt.EventQueue.invokeLater(() -> new Volta().setVisible(true));
     }
 
+    public int validacionInt(String s) {
+        int i = 0;
+        boolean bandera = false;
+        while(!bandera) {
+            try {
+                i = Integer.parseInt(s);
+                bandera = true;
+            }
+            catch(Exception e) {
+                s = JOptionPane.showInputDialog(null, "No Valido Intente de nuevo: ");
+            }
+        }
+        return i;
+    }
+    public String validacionStr(String mensaje) {
+        String entrada = "";
+        boolean hasDigit = false;
+        while(!hasDigit) {
+            entrada = JOptionPane.showInputDialog(null, mensaje);
+            if (entrada == null || entrada.trim().isEmpty()) {
+                JOptionPane.showMessageDialog(null, "Error, no puede estar vacío.", "Error", JOptionPane.ERROR_MESSAGE);
+                continue;
+            }
+            boolean hasNum = false;
+            for (int i = 0; i < entrada.length(); i++) {
+                if (Character.isDigit(entrada.charAt(i))) {
+                    hasNum = true;
+                    break;
+                }
+            }
+            if(hasNum) {
+                JOptionPane.showMessageDialog(null, "Error, contiene un numero. Intente de nuevo.", "Error", JOptionPane.ERROR_MESSAGE);
+                continue;
+            } else hasDigit = true;
+        }
+        return entrada;
+    }
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btn_CrearEquipo;
+    private javax.swing.JButton btn_CrearEstadio;
+    private javax.swing.JButton btn_CrearJugador;
+    private javax.swing.JButton btn_Simulacion;
+    private javax.swing.JButton btn_VerListados;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTextArea jTextArea1;
     // End of variables declaration//GEN-END:variables
 }
